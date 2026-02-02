@@ -1,1 +1,6 @@
+git rm --cached env .env 2>/dev/null
+echo -e "\n.env\nenv\n__pycache__/\n" >> .gitignore
+git add .gitignore
+git commit -m "Remove env do repo e adiciona ao .gitignore"
+git push
 USER_AGENT = Mozilla/5.0
