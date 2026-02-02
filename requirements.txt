@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-openai
+python-dotenv
+bs4
+pymupdf
+unstructured
+fake-useragent
+langchain-google-genai
